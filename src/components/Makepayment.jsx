@@ -15,7 +15,7 @@ const Makepayment = () => {
     // console.log("The details passed from getproducts are:",product)
 
     //Below we specify the image based url
-    const img_url = "https://kbenkamotho.alwaysdata.net/static/images/"
+    const img_url = "https://tabbyondego.alwaysdata.net/static/images/"
 
     //Initialize hooks to manage the state of your application
     const[number,setNumber]=useState("");
@@ -40,7 +40,7 @@ const Makepayment = () => {
             formdata.append("phone",number)
             formdata.append("amount",product.product_cost)
 
-            const response = await axios.post("https://kbenkamotho.alwaysdata.net/api/mpesa_payment",formdata)
+            const response = await axios.post("https://tabbyondego.alwaysdata.net/api/mpesa_payment",formdata)
 
             //Set loading back to default
             setLoading(false)

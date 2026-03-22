@@ -65,9 +65,9 @@ const Signin = () => {
   }
 
   return (
-    <div className='row justify-content-center mt-4'>
-        <div className='col-md-6 card shadow p-4'>
-          <h1 className='text-primary'>Sign In</h1>
+    <div className='row justify-content-center mt-4 bg-dark'>
+        <div className='col-md-6 card shadow p-4 bg-dark'>
+          <h1 className='text-danger'>Sign In</h1>
           <h5 className="text-info">{loading}</h5>
           <h3 className="text-success">{success}</h3>
           <h4 className="text-danger">{error}</h4>
@@ -91,9 +91,9 @@ const Signin = () => {
 
             <input type="submit"
             value= "Sign In"
-            className='btn btn-primary'/> <br /> <br />
+            className='btn btn-danger'/> <br /> <br />
 
-            Already have an account? <Link to={'/signin'}>signin</Link>
+            <p className="text-light">Don't have an account?</p> <Link to={'/signup'} className='text-danger'>signup</Link>
           </form>
         </div>
     </div>

@@ -66,9 +66,9 @@ const Addproducts = () => {
   }
 
   return (
-    <div className='row justify-content-center mt-4'>
-      <div className="col-md-6 p-4 card shadow">
-        <h3 className='text-primary'>Welcome to the fashion closet</h3>
+    <div className='row justify-content-center mt-4 bg-dark'>
+      <div className="col-md-6 p-4 card shadow bg-dark">
+        <h3 className='text-danger'>Welcome to the fashion closet</h3>
 
         {/* Bind the loading hook */}
         {loading && <Loader/>}
@@ -102,7 +102,7 @@ const Addproducts = () => {
           onChange={(e)=>setProductCost(e.target.value)}/> <br />
           {/* {product_cost} */}
 
-          <label className='text-primary'>Product Photo</label>
+          <label className='text-danger'>Product Photo</label>
           <input type="file"
           className='form-control'
           required
@@ -112,7 +112,7 @@ const Addproducts = () => {
 
           <input type="submit"
           value="Add cloth"
-          className='btn btn-outline-primary' />
+          className='btn btn-outline-light text-danger' />
         </form>
       </div>
     </div>

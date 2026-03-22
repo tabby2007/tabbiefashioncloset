@@ -12,8 +12,14 @@ function App() {
     <Router>
     <div className="App">
       <header className="App-header">
-      <h2>  Welcome to tabbie fashion closet</h2>
+      <h2 className='text-danger'>  Welcome to tabbie fashion closet</h2>
       </header>
+      <nav>
+        <Link to="/" className='btn btn-dark btn-sm m-1 text-danger'>Home</Link>
+        <Link to="/addproducts" className='btn btn-dark btn-sm m-1 text-danger'>Add products</Link>
+        <Link to="/signin" className='btn btn-dark btn-sm m-1 text-danger'>Signin</Link>
+        <Link to="/signup" className='btn btn-dark btn-sm m-1 text-danger'>Signup</Link>
+      </nav>
       <Routes>
         <Route path='/' element={<Getproducts/>}/>
         <Route path='/signup'element={<Signup/>}/>

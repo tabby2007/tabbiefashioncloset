@@ -15,7 +15,7 @@ const Getproducts = () => {
     const navigate = useNavigate()
 
     //Below we specify the image based url
-    const img_url = "https://kbenkamotho.alwaysdata.net/static/images/"
+    const img_url = "https://tabbyondego.alwaysdata.net/static/images/"
 
     //Create a function to help you fetch the products from your API
     const fetchProducts =async()=>{
@@ -50,7 +50,7 @@ const Getproducts = () => {
 
   return (
     <div className='row'>
-      <h1 className="text-primary">Available clothes</h1>
+      <h1 className="text-danger">Available clothes</h1>
         {loading && <Loader/>}
         <h4 className="text-danger">{error}</h4>
 
@@ -58,16 +58,16 @@ const Getproducts = () => {
 
         {products.map((product) => (
                  <div className="col-md-3 justify-content-center mb-3">
-           <div className="card shadow">
+           <div className="card shadow mx-auto">
              <img 
              src={img_url+product.product_photo}
              alt="product name"
-             className='product_img mt-3' />
+             className='product_img mt-5' />
 
              <div className="card-body">
               <h5 className="text-primary"> {product.product_name}</h5>
 
-              <p className="text-dark"> {product.product_description.slice(0,20)}..</p>
+              <p className="text-dark"> {product.product_description.slice(0,20)}...</p>
 
               <h4 className="text-danger">Kes {product.product_cost}</h4>
 
