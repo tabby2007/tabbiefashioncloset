@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import Loader from './Loader';
 import axios from 'axios';
+import Footer from './Footer';
 
 const Addproducts = () => {
 
@@ -66,7 +67,7 @@ const Addproducts = () => {
   }
 
   return (
-    <div className='row justify-content-center mt-4 bg-dark'>
+    <div className='row justify-content-center mt-4 bg-dark bgimage'>
       <div className="col-md-6 p-4 card shadow bg-dark">
         <h3 className='text-danger'>Welcome to the fashion closet</h3>
 
@@ -115,6 +116,7 @@ const Addproducts = () => {
           className='btn btn-outline-light text-danger' />
         </form>
       </div>
+      <Footer/>
     </div>
   )
 }

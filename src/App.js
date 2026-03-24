@@ -7,6 +7,7 @@ import Addproducts from './components/Addproducts';
 import Getproducts from './components/Getproducts';
 import Makepayment from './components/Makepayment';
 import Notfound from './components/Notfound';
+import Mycarousel from './components/Mycarousel';
 function App() {
   return (
     <Router>
@@ -27,6 +28,8 @@ function App() {
         <Route path='/addproducts' element={<Addproducts/>}/>
         <Route path='/makepayment' element={<Makepayment/>}/>
         <Route path='*'element={<Notfound/>}/>
+        {/* <Route path='/mycarousel' element={<Mycarousel/>}/> */}
+
       </Routes>
     </div>
     </Router>

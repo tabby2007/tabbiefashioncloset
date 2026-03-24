@@ -1,6 +1,7 @@
 import axios from 'axios';
 import React, { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom';
+import Footer from './Footer';
 
 const Signin = () => {
 
@@ -65,7 +66,7 @@ const Signin = () => {
   }
 
   return (
-    <div className='row justify-content-center mt-4 bg-dark'>
+    <div className='row justify-content-center mt-4 background bgimage'>
         <div className='col-md-6 card shadow p-4 bg-dark'>
           <h1 className='text-danger'>Sign In</h1>
           <h5 className="text-info">{loading}</h5>
@@ -96,6 +97,7 @@ const Signin = () => {
             <p className="text-light">Don't have an account?</p> <Link to={'/signup'} className='text-danger'>signup</Link>
           </form>
         </div>
+        <Footer/>
     </div>
   )
 }

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import Loader from './Loader';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
+import Footer from './Footer';
 
 const Getproducts = () => {
 
@@ -49,7 +50,7 @@ const Getproducts = () => {
     // console.log(products)
 
   return (
-    <div className='row'>
+    <div className='row bgimage'>
       <h1 className="text-danger">Available clothes</h1>
         {loading && <Loader/>}
         <h4 className="text-danger">{error}</h4>
@@ -76,6 +77,7 @@ const Getproducts = () => {
            </div>
         </div>
         ))}
+        <Footer/>
     </div>
   )
 }

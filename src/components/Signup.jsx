@@ -1,6 +1,7 @@
 import axios from 'axios';
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom';
+import Footer from './Footer';
 
 const Signup = () => {
   //Initialize the hooks
@@ -63,7 +64,7 @@ const Signup = () => {
 
 
   return (
-    <div className='row justify-content-center mt-4 bg-dark'>
+    <div className='row justify-content-center mt-4 bgimage'>
         <div className="card col-md-6 shadow p-4 bg-dark">
           <h1 className='text-danger'>Sign Up</h1>
 
@@ -111,6 +112,7 @@ const Signup = () => {
             <p className="text-light">Already have an account?</p><Link to={'/signin'} className='text-danger'>signin</Link>
           </form>
         </div>
+        <Footer/>
     </div>
   )
 }
